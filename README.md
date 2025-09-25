@@ -1,0 +1,2 @@
+# setupmy
+my setup
